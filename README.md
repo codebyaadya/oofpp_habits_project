@@ -35,13 +35,13 @@ All external dependencies are listed in `requirements.txt`.
 Clone the repository:
 
 ```bash
-git clone https://github.com/codebyaadya/HabiTrack.git
+git clone https://github.com/codebyaadya/oofpp_habits_project.git
 ```
 
 Navigate to the project directory:
 
 ```bash
-cd HabiTrack
+cd oofpp_habits_project
 ```
 
 Create a virtual environment (recommended):
